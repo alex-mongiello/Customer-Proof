@@ -3,10 +3,10 @@
   "version": "1.0.0",
   "description": "Peerbound Customer Proof LinkedIn Video - 60s motion graphics built with Remotion",
   "scripts": {
-    "studio": "npx remotion studio src/index.ts",
-    "render": "npx remotion render src/index.ts CustomerProofVideo out/video.mp4",
-    "preview": "npx remotion still src/index.ts CustomerProofVideo out/preview.png --frame=540",
-    "build": "npx remotion bundle src/index.ts"
+    "studio": "npx remotion studio src/index.tsx",
+    "render": "npx remotion render src/index.tsx CustomerProofVideo out/video.mp4",
+    "preview": "npx remotion still src/index.tsx CustomerProofVideo out/preview.png --frame=540",
+    "build": "npx remotion bundle src/index.tsx"
   },
   "keywords": [],
   "author": "Peerbound",
